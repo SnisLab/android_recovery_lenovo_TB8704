@@ -2,9 +2,9 @@
 
 ## Update 2026-11-29
 
-Work on this recovery tree is paused. The TWRP installed on the device is used unchanged as the rescue
-path for the mainline Linux 6.12 work (temporary `fastboot boot` only). Its exact origin is still to be
-verified read-only on the device. The history below is kept for reference.
+Work on this recovery tree is paused. The device runs the Phase 1D image
+`TB8704F-twrp-phase1d1q-rpmb.img` (TWRP 3.7.0_9-0, verified read-only on the device, release
+`twrp-3.7.0_9-tb8704f-1`). It is used unchanged as the rescue path for the mainline Linux 6.12 work. The history below is kept for reference.
 
 ## Current phase
 

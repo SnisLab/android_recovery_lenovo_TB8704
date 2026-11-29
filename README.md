@@ -19,13 +19,15 @@ Development repository for a modern recovery environment for the Lenovo Tab 4 8 
 
 ## Status (2026-11-29)
 
-- The TWRP 12.1 bring-up in this tree was frozen (no UI reached, see `docs/status.md`);
-  TWRP 8.1 (Omni) was evaluated as an alternative (`docs/phase-1d-twrp-8.1-transition.md`).
-- The release `r2.3.2-k2.4-kernel-test` is a test image that has not been boot-tested. Do not flash it.
-- The recovery currently installed on the TB-8704F is a working TWRP and serves as the rescue path for
-  the mainline kernel work (`SnisLab/linux_lenovo_TB8704`). Which build it is (this tree or a third-party
-  image) has not been verified yet; it will be identified read-only on the device.
-- The recovery partition is not changed by the mainline or Android 16 work.
+- **Installed on the TB-8704F:** TWRP 3.7.0_9-0 (Omni 8.1 based tree, Phase 1D, see
+  `docs/phase-1d-twrp-8.1-transition.md`) with the stock Lenovo kernel 3.18.71, image
+  `TB8704F-twrp-phase1d1q-rpmb.img` (sha256 `14b2d801…d3475`, 23582720 bytes). Verified read-only on the
+  device on 2026-11-29 (recovery partition prefix matches the image byte for byte). It is available as
+  release `twrp-3.7.0_9-tb8704f-1`.
+- It is the rescue path for the mainline kernel work (`SnisLab/linux_lenovo_TB8704`) and is not changed
+  by the mainline or Android 16 work.
+- The TWRP 12.1 bring-up in this tree was frozen (no UI reached, see `docs/status.md`).
+- The former test release `r2.3.2-k2.4-kernel-test` (never boot-tested) was removed.
 
 ## Related repositories
 
