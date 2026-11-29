@@ -1,5 +1,11 @@
 # Project status
 
+## Update 2026-11-29
+
+Work on this recovery tree is paused. The TWRP installed on the device is used unchanged as the rescue
+path for the mainline Linux 6.12 work (temporary `fastboot boot` only). Its exact origin is still to be
+verified read-only on the device. The history below is kept for reference.
+
 ## Current phase
 
 **Phase 1C.4 complete; TWRP 12.1 bring-up frozen; Phase 1D evaluates TWRP 8.1**

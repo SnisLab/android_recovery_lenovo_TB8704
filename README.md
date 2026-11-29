@@ -17,14 +17,19 @@ Development repository for a modern recovery environment for the Lenovo Tab 4 8 
 - Do not copy configuration from TB-8504, TB-8703, or other MSM8953 devices without verifying it against TB-8704F sources or hardware.
 - Keep changes small and reviewable.
 
-## Status
+## Status (2026-11-29)
 
-Phase 0 is complete. Phase 1A device-tree construction is in progress for
-TWRP 12.1 using the temporary, provenance-documented TB-8704F prebuilt
-kernel. No recovery image has been built, booted, or flashed.
+- The TWRP 12.1 bring-up in this tree was frozen (no UI reached, see `docs/status.md`);
+  TWRP 8.1 (Omni) was evaluated as an alternative (`docs/phase-1d-twrp-8.1-transition.md`).
+- The release `r2.3.2-k2.4-kernel-test` is a test image that has not been boot-tested. Do not flash it.
+- The recovery currently installed on the TB-8704F is a working TWRP and serves as the rescue path for
+  the mainline kernel work (`SnisLab/linux_lenovo_TB8704`). Which build it is (this tree or a third-party
+  image) has not been verified yet; it will be identified read-only on the device.
+- The recovery partition is not changed by the mainline or Android 16 work.
 
 ## Related repositories
 
 - `SnisLab/android_device_lenovo_TB8704`
+- `SnisLab/tb8704f-build`
 - `SnisLab/android_kernel_lenovo_msm8953`
 - `SnisLab/linux_lenovo_TB8704`
